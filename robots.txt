@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rodentsantsbrentwood.com/sitemap.xml
